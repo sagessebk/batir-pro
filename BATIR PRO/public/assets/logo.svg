@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 283 68" role="img" aria-labelledby="title"><title id="title">Bâtir Pro</title><g transform="translate(1 0)"><defs>
+    <linearGradient id="roof" x1="0" y1=".7" x2="1" y2=".3" gradientUnits="objectBoundingBox"><stop stop-color="#a8b4ff"/><stop offset=".53" stop-color="#c7a4fc"/><stop offset="1" stop-color="#f1c5dc"/></linearGradient>
+    <linearGradient id="face" x2=".85" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#5946c6"/><stop offset="1" stop-color="#39287d"/></linearGradient>
+  </defs>
+  <path fill="url(#roof)" d="m4 20 27-15 12 7-27 15z"/>
+  <path fill="#8e79e7" d="m4 20 12 7v34L4 54z"/>
+  <path fill="url(#face)" fill-rule="evenodd" d="m16 27 26-15q9-5 9 4v5q0 5-4 9 6-2 6 4v6q0 6-7 10L16 67zm8 1v7l16-9q3-2 3-5v-2zm0 15v8l18-10q3-2 3-5v-2z" transform="translate(0 -1) scale(1 .94)"/>
+  <path fill="#f4e8ff" opacity=".65" d="m4 20 12 6.6 27-14.8-27 16.1z"/></g>
+  <text x="70" y="50" fill="#251d3e" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-2.3">Bâtir <tspan fill="#6850bb" font-weight="550">Pro</tspan></text>
+</svg>
